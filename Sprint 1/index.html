@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Code Time Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Claude Code Time Tracker</h1>
+    </header>
+
+    <section class="timer-section" id="timer-section">
+      <div class="timer-display" id="timer-display">00:00:00</div>
+      <div class="today-total">Today total: <span id="today-total">0m</span></div>
+      <button id="toggle-btn" class="btn btn-start">Start Session</button>
+    </section>
+
+    <section class="dashboard">
+      <h2>Daily Dashboard</h2>
+      <div id="day-list" class="day-list"></div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
